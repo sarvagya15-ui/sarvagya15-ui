@@ -12,7 +12,7 @@ Aspiring Data Analyst / Data Scientist | BCA in Data Science & AI, BBD Universit
 Full-stack SaaS-ready web app to generate and validate Schema.org JSON-LD structured data (Product, FAQ, Course schemas) for SEO.
 - **Stack:** Flask, SQLAlchemy, SQLite, HTML/CSS/JS
 - **Features:** User authentication, JSON-LD validation, SEO health scoring, schema history management
-- 🔗 [Live Demo](https://rich-struct-sigma.vercel.app/) · [Source Code](https://github.com/sarvagya15-ui/richstruct)
+- 🔗 [Live Demo](https://rich-struct-sarvagya15-uis-projects.vercel.app/) · [Source Code](https://github.com/sarvagya15-ui/richstruct)
 
 ### 🚗 [Car Price Predictor](https://github.com/sarvagya15-ui/car-price-predictor)
 Interactive ML web app predicting used car resale prices.
